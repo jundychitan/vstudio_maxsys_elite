@@ -1,0 +1,5 @@
+# Install as /etc/maxsys_elite.cfg, or set MAXSYS_ELITE_CONFIG to an absolute filename.
+working_directory = "/home/admin/projects";
+
+# Relative -o directories are resolved from working_directory.
+# Without -o, output files are written directly into working_directory.

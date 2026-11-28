@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source files">
+      <UniqueIdentifier>{f3a051e7-a744-473f-8b54-9995af75f113}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header files">
+      <UniqueIdentifier>{37c7bc69-4f0b-4fa7-86f9-39dc6f78754a}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource files">
+      <UniqueIdentifier>{eadb130a-97df-4068-aff0-95edd9868d91}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="Make files">
+      <UniqueIdentifier>{c646b61c-af9e-41df-a96a-8b2cc9f1a848}</UniqueIdentifier>
+      <Extensions>*.mak</Extensions>
+    </Filter>
+    <Filter Include="VisualGDB settings">
+      <UniqueIdentifier>{77b78698-2514-44e0-8fce-72a35c984bbc}</UniqueIdentifier>
+      <Extensions>*.vgdbsettings</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="maxsys_elite.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="data_output.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="maxcom_client.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="maxcom_link.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="maxcom_loadprofile.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+    <ClCompile Include="transport.c">
+      <Filter>Source files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Makefile" />
+    <None Include="debug.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="maxsys_elite-Debug.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+    <None Include="release.mak">
+      <Filter>Make files</Filter>
+    </None>
+    <None Include="maxsys_elite-Release.vgdbsettings">
+      <Filter>VisualGDB settings</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="data_output.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="maxcom_client.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="maxcom_link.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="maxcom_loadprofile.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+    <ClInclude Include="transport.h">
+      <Filter>Header files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
